@@ -1,0 +1,14 @@
+{
+  "title": "Spider-Man: Edge of Time",
+  "title_id": "415608B2",
+  "version": "0.0.0.2",
+  "discs": {
+    "1": {
+      "media_id": "13B1B679",
+      "executables": {
+        "default.xex": "dd95da823f100c083629d410f276b2799d8847acb0137c7baaff1d8b176bc3c9",
+        "data/gamelogic.dll": "c93f64a58b91ac4f2ea64f3f79a7e84135241d7d4846f14569928e0a89a7d63b"
+      }
+    }
+  }
+}

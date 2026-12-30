@@ -1,0 +1,26 @@
+template_dir = "templates"
+
+[project]
+name = "spidermaneot"
+sdk_version = "0.13.1"
+game_root = "input"
+
+# Version 0.0.0.2, media 13B1B679. Every address below belongs to the executables whose hashes are
+# pinned in disc-manifest.json.
+[entrypoint]
+file_path = "input/default.xex"
+out_directory_path = "generated/default"
+# C runtime setjmp/longjmp, found by their register save and restore (std r13,152(r3) /
+# ld r13,152(r7)) before the first run.
+setjmp_address = 0x82340080
+longjmp_address = 0x8233FB50
+
+# The game's own code; default.xex holds the engine.
+[[modules]]
+file_path = "input/data/gamelogic.dll"
+guest_path = 'game:\data\gamelogic.dll'
+project_name = "spidermaneot_gamelogic"
+out_directory_path = "generated/gamelogic"
+
+[vector_math]
+vexptefp = "exact"
